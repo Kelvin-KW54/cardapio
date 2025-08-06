@@ -5,16 +5,16 @@
 - 
 
 ## Terça
-- 
+- Galinhada
 
 ## Quarta
-- 
+- Lasanha
 
 ## Quinta
-- 
+- Feijoada
 
 ## Sexta
-- 
+- Bife 
 
 ## Sábado
-- 
+- Macarronada
